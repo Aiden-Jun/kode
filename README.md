@@ -2,7 +2,7 @@
 
 Agentic coding tool designed for LLMs with small context windows
 
-![Kode](images/kode.png)
+![Example session: Kode asks before fixing a bug in calc.py](images/kode.png)
 
 ## Install
 You need Python 3.10+ and [Ollama](https://ollama.com/).
