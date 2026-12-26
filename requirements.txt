@@ -1,2 +1,2 @@
-rich
-clean-ollama
+rich>=13
+ollama>=0.6

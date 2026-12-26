@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kode"
+description = "Agentic coding tool designed for LLMs with small context windows"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Aiden Jun" }]
+dependencies = ["rich>=13", "ollama>=0.6"]
+dynamic = ["version"]
+
+[project.scripts]
+kode = "kode.cli:main"
+
+[tool.setuptools]
+packages = ["kode"]
+
+[tool.setuptools.dynamic]
+version = { attr = "kode.__version__" }
